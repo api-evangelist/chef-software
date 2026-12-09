@@ -66,13 +66,13 @@
 
 Chef Software is the DevOps automation company behind Chef Infra, Chef InSpec, Chef Habitat, and Chef Automate, now part of Progress Software. Chef pioneered infrastructure-as-code, letting teams define, deploy, and continuously enforce the configuration, compliance, and security posture of servers and applications across data centers and cloud at any scale. Chef Automate exposes a REST API (generated from gRPC service definitions via grpc-gateway) for managing compliance reporting, node management, configuration management, secrets, data feeds, event feeds, IAM (users, teams, tokens, policies, rules), and the application service catalog. Authentication is via API tokens presented in the api-token HTTP header. Chef also ships a deep open-source ecosystem of Ruby client tooling (chef-client, InSpec, Ohai, Berkshelf, chef-cli, knife) distributed on RubyGems, all developed in the open on the chef GitHub org.
 
-**Areas:** Company · DevOps · Infrastructure Automation · Configuration Management · Compliance · Security · Infrastructure as Code · Cloud · Continuous Compliance
+**Areas:** Company · DevOps · Infrastructure Automation · Configuration Management · Compliance · Security · Infrastructure as Code · Cloud · Continuous Compliance · Node Management
 
 ## Chef Software on APIs.io
 
 Everything profiled for Chef Software is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/chef-software/](https://apis.io/providers/chef-software/)** — or go straight to one of the APIs or properties below.
 
-### APIs (30)
+### APIs (46)
 
 - [Chef Software ApplicationsService API](https://apis.io/apis/chef-software/chef-software-applicationsservice-api/) — The ApplicationsService API from Chef Software — 2 operation(s) for applicationsservice.
 - [Chef Software Authorization API](https://apis.io/apis/chef-software/chef-software-authorization-api/) — The Authorization API from Chef Software — 2 operation(s) for authorization.
@@ -83,7 +83,6 @@ Everything profiled for Chef Software is published on APIs.io rather than in thi
 - [Chef Software DatafeedService API](https://apis.io/apis/chef-software/chef-software-datafeedservice-api/) — The DatafeedService API from Chef Software — 6 operation(s) for datafeedservice.
 - [Chef Software DataLifecycle API](https://apis.io/apis/chef-software/chef-software-datalifecycle-api/) — The DataLifecycle API from Chef Software — 15 operation(s) for datalifecycle.
 - [Chef Software EventFeedService API](https://apis.io/apis/chef-software/chef-software-eventfeedservice-api/) — The EventFeedService API from Chef Software — 4 operation(s) for eventfeedservice.
-- [Chef Software Hidden API](https://apis.io/apis/chef-software/chef-software-hidden-api/) — The hidden API from Chef Software — 5 operation(s) for hidden.
 - [Chef Software InfraProxy API](https://apis.io/apis/chef-software/chef-software-infraproxy-api/) — The InfraProxy API from Chef Software — 36 operation(s) for infraproxy.
 - [Chef Software JobsService API](https://apis.io/apis/chef-software/chef-software-jobsservice-api/) — The JobsService API from Chef Software — 4 operation(s) for jobsservice.
 - [Chef Software NodeManagerService API](https://apis.io/apis/chef-software/chef-software-nodemanagerservice-api/) — The NodeManagerService API from Chef Software — 9 operation(s) for nodemanagerservice.
@@ -103,7 +102,24 @@ Everything profiled for Chef Software is published on APIs.io rather than in thi
 - [Chef Software Tokens API](https://apis.io/apis/chef-software/chef-software-tokens-api/) — The tokens API from Chef Software — 2 operation(s) for tokens.
 - [Chef Software Users API](https://apis.io/apis/chef-software/chef-software-users-api/) — The users API from Chef Software — 3 operation(s) for users.
 - [Chef Software UserSettingsService API](https://apis.io/apis/chef-software/chef-software-usersettingsservice-api/) — The UserSettingsService API from Chef Software — 1 operation(s) for usersettingsservice.
-- [Chef Software Job Scheduler API](https://apis.io/apis/chef-software/chef-software-job-scheduler-api/) — The Job Scheduler API from Chef Software — 4 operation(s) for job scheduler.
+- [Chef Software Authenticate API](https://apis.io/apis/chef-software/chef-software-authenticate-api/) — The Authenticate API from Chef Software, for authenticate.
+- [Chef Software Deployment API](https://apis.io/apis/chef-software/chef-software-deployment-api/) — The Deployment API from Chef Software, for deployment.
+- [Chef Software Depot API](https://apis.io/apis/chef-software/chef-software-depot-api/) — The Depot API from Chef Software, for depot.
+- [Chef Software Ext API](https://apis.io/apis/chef-software/chef-software-ext-api/) — The Ext API from Chef Software, for ext.
+- [Chef Software Gateway API](https://apis.io/apis/chef-software/chef-software-gateway-api/) — The Gateway API from Chef Software, for gateway.
+- [Chef Software Jobs API](https://apis.io/apis/chef-software/chef-software-jobs-api/) — The Jobs API from Chef Software, for jobs.
+- [Chef Software Legacy Data Collector API](https://apis.io/apis/chef-software/chef-software-legacydatacollector-api/) — The LegacyDataCollector API from Chef Software, for legacydatacollector.
+- [Chef Software License API](https://apis.io/apis/chef-software/chef-software-license-api/) — The License API from Chef Software, for license.
+- [Chef Software Notifications API](https://apis.io/apis/chef-software/chef-software-notifications-api/) — The Notifications API from Chef Software, for notifications.
+- [Chef Software Notify API](https://apis.io/apis/chef-software/chef-software-notify-api/) — The Notify API from Chef Software, for notify.
+- [Chef Software Profile API](https://apis.io/apis/chef-software/chef-software-profile-api/) — The Profile API from Chef Software, for profile.
+- [Chef Software Rdeps API](https://apis.io/apis/chef-software/chef-software-rdeps-api/) — The Rdeps API from Chef Software, for rdeps.
+- [Chef Software Settings API](https://apis.io/apis/chef-software/chef-software-settings-api/) — The Settings API from Chef Software, for settings.
+- [Chef Software Status API](https://apis.io/apis/chef-software/chef-software-status-api/) — The Status API from Chef Software, for status.
+- [Chef Software Telemetry API](https://apis.io/apis/chef-software/chef-software-telemetry-api/) — The Telemetry API from Chef Software, for telemetry.
+- [Chef Software User API](https://apis.io/apis/chef-software/chef-software-user-api/) — The User API from Chef Software, for user.
+- [Chef Software Hidden API](https://apis.io/apis/chef-software/chef-software-hidden-api/) — The hidden API from Chef Software, for hidden.
+- [Chef Software Job Scheduler API](https://apis.io/apis/chef-software/chef-software-job-scheduler-api/) — The Job Scheduler API from Chef Software, for job scheduler.
 
 ### Published properties
 
@@ -126,6 +142,43 @@ Model Context Protocol servers that expose the API to agents.
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [Chef Software Agentic Access](https://apis.io/agentic-access/chef-software/chef-software-agentic-access/)
+
+#### JSON Schema (157)
+
+The data models the API reads and writes.
+
+- [chef.automate.api.applications.GetServicesUsageCountResponse](https://apis.io/schemas/chef-software/chef-software-chef-automate-api-applications-get-services-usage-count-response/)
+- [chef.automate.api.applications.HealthCounts](https://apis.io/schemas/chef-software/chef-software-chef-automate-api-applications-health-counts/)
+- [chef.automate.api.applications.PeriodicJobConfig](https://apis.io/schemas/chef-software/chef-software-chef-automate-api-applications-periodic-job-config/)
+- [chef.automate.api.applications.PeriodicMandatoryJobConfig](https://apis.io/schemas/chef-software/chef-software-chef-automate-api-applications-periodic-mandatory-job-config/)
+- [chef.automate.api.applications.RunDeleteDisconnectedServicesJobReq](https://apis.io/schemas/chef-software/chef-software-chef-automate-api-applications-run-delete-disconnected-services-job-req/)
+- [chef.automate.api.applications.RunDeleteDisconnectedServicesJobResponse](https://apis.io/schemas/chef-software/chef-software-chef-automate-api-applications-run-delete-disconnected-services-job-response/)
+- [chef.automate.api.applications.RunDisconnectedServicesJobReq](https://apis.io/schemas/chef-software/chef-software-chef-automate-api-applications-run-disconnected-services-job-req/)
+- [chef.automate.api.applications.RunDisconnectedServicesJobResponse](https://apis.io/schemas/chef-software/chef-software-chef-automate-api-applications-run-disconnected-services-job-response/)
+- [chef.automate.api.applications.ServiceGroups](https://apis.io/schemas/chef-software/chef-software-chef-automate-api-applications-service-groups/)
+- [chef.automate.api.applications.ServicesBySGRes](https://apis.io/schemas/chef-software/chef-software-chef-automate-api-applications-services-by-sgres/)
+- [chef.automate.api.applications.ServicesDistinctValuesRes](https://apis.io/schemas/chef-software/chef-software-chef-automate-api-applications-services-distinct-values-res/)
+- [chef.automate.api.applications.ServicesRes](https://apis.io/schemas/chef-software/chef-software-chef-automate-api-applications-services-res/)
+- [chef.automate.api.applications.ServicesStatsRes](https://apis.io/schemas/chef-software/chef-software-chef-automate-api-applications-services-stats-res/)
+- [Telemetry](https://apis.io/schemas/chef-software/chef-software-chef-automate-api-applications-update-telemetry-reported-request/)
+- [chef.automate.api.applications.UpdateTelemetryReportedResponse](https://apis.io/schemas/chef-software/chef-software-chef-automate-api-applications-update-telemetry-reported-response/)
+- [chef.automate.api.cds.request.Credentials](https://apis.io/schemas/chef-software/chef-software-chef-automate-api-cds-request-credentials/)
+- [chef.automate.api.cds.request.InstallContentItem](https://apis.io/schemas/chef-software/chef-software-chef-automate-api-cds-request-install-content-item/)
+- [chef.automate.api.cds.response.ContentEnabled](https://apis.io/schemas/chef-software/chef-software-chef-automate-api-cds-response-content-enabled/)
+- [chef.automate.api.cds.response.ContentItems](https://apis.io/schemas/chef-software/chef-software-chef-automate-api-cds-response-content-items/)
+- [chef.automate.api.cds.response.Credentials](https://apis.io/schemas/chef-software/chef-software-chef-automate-api-cds-response-credentials/)
+- [chef.automate.api.cds.response.InstallContentItem](https://apis.io/schemas/chef-software/chef-software-chef-automate-api-cds-response-install-content-item/)
+- [chef.automate.api.cfgmgmt.request.CreateRollout](https://apis.io/schemas/chef-software/chef-software-chef-automate-api-cfgmgmt-request-create-rollout/)
+- [chef.automate.api.cfgmgmt.response.NodeAttribute](https://apis.io/schemas/chef-software/chef-software-chef-automate-api-cfgmgmt-response-node-attribute/)
+- [NodeSegmentsWithRolloutProgress](https://apis.io/schemas/chef-software/chef-software-chef-automate-api-cfgmgmt-response-node-segments-with-rollout-progress/)
+- [chef.automate.api.cfgmgmt.response.NodesCounts](https://apis.io/schemas/chef-software/chef-software-chef-automate-api-cfgmgmt-response-nodes-counts/)
+- …and 132 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Chef Software Context](https://apis.io/jsonld/chef-software/chef-software-context/)
 
 #### Collections (60)
 
@@ -158,11 +211,42 @@ Postman and Open Collection request collections.
 - [external/applications/applications.proto ApplicationsService service_groups API](https://apis.io/collections/chef-software/open-chef-software-service-groups-api/)
 - …and 35 more published on APIs.io
 
-#### Overlays (1)
+#### Overlays (31)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
+- [Chef Software Applicationsservice Api Phrasing Overlay](https://apis.io/overlays/chef-software/chef-software-applicationsservice-api-phrasing-overlay/)
+- [Chef Software Authorization Api Phrasing Overlay](https://apis.io/overlays/chef-software/chef-software-authorization-api-phrasing-overlay/)
+- [Chef Software Cds Api Phrasing Overlay](https://apis.io/overlays/chef-software/chef-software-cds-api-phrasing-overlay/)
+- [Chef Software Chefingester Api Phrasing Overlay](https://apis.io/overlays/chef-software/chef-software-chefingester-api-phrasing-overlay/)
+- [Chef Software Comp Assets Api Phrasing Overlay](https://apis.io/overlays/chef-software/chef-software-comp-assets-api-phrasing-overlay/)
+- [Chef Software Configmgmt Api Phrasing Overlay](https://apis.io/overlays/chef-software/chef-software-configmgmt-api-phrasing-overlay/)
+- [Chef Software Datafeedservice Api Phrasing Overlay](https://apis.io/overlays/chef-software/chef-software-datafeedservice-api-phrasing-overlay/)
+- [Chef Software Datalifecycle Api Phrasing Overlay](https://apis.io/overlays/chef-software/chef-software-datalifecycle-api-phrasing-overlay/)
+- [Chef Software Eventfeedservice Api Phrasing Overlay](https://apis.io/overlays/chef-software/chef-software-eventfeedservice-api-phrasing-overlay/)
+- [Chef Software Hidden Api Phrasing Overlay](https://apis.io/overlays/chef-software/chef-software-hidden-api-phrasing-overlay/)
 - [Chef Software Iam V2 Tokens Overlay](https://apis.io/overlays/chef-software/chef-software-iam-v2-tokens-overlay/)
+- [Chef Software Infraproxy Api Phrasing Overlay](https://apis.io/overlays/chef-software/chef-software-infraproxy-api-phrasing-overlay/)
+- [Chef Software Job Scheduler Api Phrasing Overlay](https://apis.io/overlays/chef-software/chef-software-job-scheduler-api-phrasing-overlay/)
+- [Chef Software Jobsservice Api Phrasing Overlay](https://apis.io/overlays/chef-software/chef-software-jobsservice-api-phrasing-overlay/)
+- [Chef Software Nodemanagerservice Api Phrasing Overlay](https://apis.io/overlays/chef-software/chef-software-nodemanagerservice-api-phrasing-overlay/)
+- [Chef Software Nodesservice Api Phrasing Overlay](https://apis.io/overlays/chef-software/chef-software-nodesservice-api-phrasing-overlay/)
+- [Chef Software Policies Api Phrasing Overlay](https://apis.io/overlays/chef-software/chef-software-policies-api-phrasing-overlay/)
+- [Chef Software Profilesservice Api Phrasing Overlay](https://apis.io/overlays/chef-software/chef-software-profilesservice-api-phrasing-overlay/)
+- [Chef Software Projects Api Phrasing Overlay](https://apis.io/overlays/chef-software/chef-software-projects-api-phrasing-overlay/)
+- [Chef Software Reportingservice Api Phrasing Overlay](https://apis.io/overlays/chef-software/chef-software-reportingservice-api-phrasing-overlay/)
+- [Chef Software Reportmanagerservice Api Phrasing Overlay](https://apis.io/overlays/chef-software/chef-software-reportmanagerservice-api-phrasing-overlay/)
+- [Chef Software Retention Api Phrasing Overlay](https://apis.io/overlays/chef-software/chef-software-retention-api-phrasing-overlay/)
+- [Chef Software Roles Api Phrasing Overlay](https://apis.io/overlays/chef-software/chef-software-roles-api-phrasing-overlay/)
+- [Chef Software Rules Api Phrasing Overlay](https://apis.io/overlays/chef-software/chef-software-rules-api-phrasing-overlay/)
+- [Chef Software Secretsservice Api Phrasing Overlay](https://apis.io/overlays/chef-software/chef-software-secretsservice-api-phrasing-overlay/)
+- …and 6 more published on APIs.io
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Chef Software API Rules](https://apis.io/rules/chef-software/chef-software-rules/)
 
 #### Security (4)
 
@@ -172,6 +256,24 @@ Authentication, trust centre, and vulnerability disclosure.
 - [Chef Software Domain Security](https://apis.io/security/chef-software/chef-software-domain-security/)
 - [Chef Software Trust Center](https://apis.io/security/chef-software/chef-software-trust-center/)
 - [Chef Software Vulnerability Disclosure](https://apis.io/security/chef-software/chef-software-vulnerability-disclosure/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Chef Software Scopes](https://apis.io/scopes/chef-software/chef-software-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Chef Software Plans Pricing](https://apis.io/plans/chef-software/chef-software-plans-pricing/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Chef Software Finops](https://apis.io/finops/chef-software/chef-software-finops/)
 
 ## Where to find this API
 
@@ -184,6 +286,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Pricing](https://www.chef.io/pricing)
 - [Sign up](https://www.chef.io/pricing)
 - [Support](https://community.chef.io/)
+- [Changelog](https://api.chef.io/changelog)
 - [Blog](https://www.chef.io/blog)
 - [Compliance](https://www.progress.com/trust-center)
 - [Terms of service](https://www.chef.io/terms-of-service)
@@ -193,18 +296,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 58.7** — strong · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 65.0** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 78.6 |
-| Contract quality | 43.8 |
-| Contract governance | 4.5 |
-| Operational transparency | 60.5 |
+| Contract quality | 44.4 |
+| Contract governance | 18.2 |
+| Operational transparency | 57.1 |
 | Developer ergonomics | 74.4 |
-| Access clarity | 60.5 |
+| Access clarity | 85.1 |
 
-**Agent readiness 22.6** — agent-aware
+**Agent readiness 32.1** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -212,23 +315,28 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Access | derived (partial credit) |
 | Reversibility Documented | documented (partial credit) |
 | MCP Server | — |
-| Auth Clarity | bearer (partial credit) |
+| Auth Clarity | served (partial credit) |
 | Idempotency | — |
 | Error Semantics | derived (partial credit) |
-| OpenAPI Examples | — |
+| OpenAPI Examples | partial |
 | Rate Limit Signal | — |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | derived (partial credit) |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
-| Delegated Identity | — |
+| Delegated Identity | served (partial credit) |
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 35.3** — Horizontal (data, software, accessibility, platform)
 

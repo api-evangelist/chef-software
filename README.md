@@ -74,29 +74,19 @@ Everything profiled for Chef Software is published on APIs.io rather than in thi
 
 ### APIs (46)
 
-- [Chef Software ApplicationsService API](https://apis.io/apis/chef-software/chef-software-applicationsservice-api/) — The ApplicationsService API from Chef Software — 2 operation(s) for applicationsservice.
 - [Chef Software Authorization API](https://apis.io/apis/chef-software/chef-software-authorization-api/) — The Authorization API from Chef Software — 2 operation(s) for authorization.
 - [Chef Software Cds API](https://apis.io/apis/chef-software/chef-software-cds-api/) — The Cds API from Chef Software — 4 operation(s) for cds.
 - [Chef Software ChefIngester API](https://apis.io/apis/chef-software/chef-software-chefingester-api/) — The ChefIngester API from Chef Software — 6 operation(s) for chefingester.
-- [Chef Software Comp_Assets API](https://apis.io/apis/chef-software/chef-software-comp-assets-api/) — The Comp_Assets API from Chef Software — 4 operation(s) for comp_assets.
-- [Chef Software ConfigMgmt API](https://apis.io/apis/chef-software/chef-software-configmgmt-api/) — The ConfigMgmt API from Chef Software — 23 operation(s) for configmgmt.
 - [Chef Software DatafeedService API](https://apis.io/apis/chef-software/chef-software-datafeedservice-api/) — The DatafeedService API from Chef Software — 6 operation(s) for datafeedservice.
 - [Chef Software DataLifecycle API](https://apis.io/apis/chef-software/chef-software-datalifecycle-api/) — The DataLifecycle API from Chef Software — 15 operation(s) for datalifecycle.
-- [Chef Software EventFeedService API](https://apis.io/apis/chef-software/chef-software-eventfeedservice-api/) — The EventFeedService API from Chef Software — 4 operation(s) for eventfeedservice.
 - [Chef Software InfraProxy API](https://apis.io/apis/chef-software/chef-software-infraproxy-api/) — The InfraProxy API from Chef Software — 36 operation(s) for infraproxy.
 - [Chef Software JobsService API](https://apis.io/apis/chef-software/chef-software-jobsservice-api/) — The JobsService API from Chef Software — 4 operation(s) for jobsservice.
 - [Chef Software NodeManagerService API](https://apis.io/apis/chef-software/chef-software-nodemanagerservice-api/) — The NodeManagerService API from Chef Software — 9 operation(s) for nodemanagerservice.
 - [Chef Software NodesService API](https://apis.io/apis/chef-software/chef-software-nodesservice-api/) — The NodesService API from Chef Software — 7 operation(s) for nodesservice.
-- [Chef Software Policies API](https://apis.io/apis/chef-software/chef-software-policies-api/) — The policies API from Chef Software — 6 operation(s) for policies.
 - [Chef Software ProfilesService API](https://apis.io/apis/chef-software/chef-software-profilesservice-api/) — The ProfilesService API from Chef Software — 5 operation(s) for profilesservice.
-- [Chef Software Projects API](https://apis.io/apis/chef-software/chef-software-projects-api/) — The projects API from Chef Software — 2 operation(s) for projects.
-- [Chef Software ReportingService API](https://apis.io/apis/chef-software/chef-software-reportingservice-api/) — The ReportingService API from Chef Software — 12 operation(s) for reportingservice.
 - [Chef Software ReportManagerService API](https://apis.io/apis/chef-software/chef-software-reportmanagerservice-api/) — The ReportManagerService API from Chef Software — 1 operation(s) for reportmanagerservice.
-- [Chef Software Retention API](https://apis.io/apis/chef-software/chef-software-retention-api/) — The retention API from Chef Software — 4 operation(s) for retention.
-- [Chef Software Roles API](https://apis.io/apis/chef-software/chef-software-roles-api/) — The roles API from Chef Software — 2 operation(s) for roles.
 - [Chef Software Rules API](https://apis.io/apis/chef-software/chef-software-rules-api/) — The rules API from Chef Software — 4 operation(s) for rules.
 - [Chef Software SecretsService API](https://apis.io/apis/chef-software/chef-software-secretsservice-api/) — The SecretsService API from Chef Software — 3 operation(s) for secretsservice.
-- [Chef Software Service Groups API](https://apis.io/apis/chef-software/chef-software-service-groups-api/) — The service_groups API from Chef Software — 9 operation(s) for service_groups.
 - [Chef Software StatsService API](https://apis.io/apis/chef-software/chef-software-statsservice-api/) — The StatsService API from Chef Software — 6 operation(s) for statsservice.
 - [Chef Software Teams API](https://apis.io/apis/chef-software/chef-software-teams-api/) — The teams API from Chef Software — 6 operation(s) for teams.
 - [Chef Software Tokens API](https://apis.io/apis/chef-software/chef-software-tokens-api/) — The tokens API from Chef Software — 2 operation(s) for tokens.
@@ -118,8 +108,18 @@ Everything profiled for Chef Software is published on APIs.io rather than in thi
 - [Chef Software Status API](https://apis.io/apis/chef-software/chef-software-status-api/) — The Status API from Chef Software, for status.
 - [Chef Software Telemetry API](https://apis.io/apis/chef-software/chef-software-telemetry-api/) — The Telemetry API from Chef Software, for telemetry.
 - [Chef Software User API](https://apis.io/apis/chef-software/chef-software-user-api/) — The User API from Chef Software, for user.
+- [Chef Software Applications Service API](https://apis.io/apis/chef-software/chef-software-applicationsservice-api/) — The ApplicationsService API from Chef Software, for applicationsservice.
+- [Chef Software Comp Assets API](https://apis.io/apis/chef-software/chef-software-comp-assets-api/) — The Comp_Assets API from Chef Software, for comp_assets.
+- [Chef Software Config Mgmt API](https://apis.io/apis/chef-software/chef-software-configmgmt-api/) — The ConfigMgmt API from Chef Software, for configmgmt.
+- [Chef Software Event Feed Service API](https://apis.io/apis/chef-software/chef-software-eventfeedservice-api/) — The EventFeedService API from Chef Software, for eventfeedservice.
 - [Chef Software Hidden API](https://apis.io/apis/chef-software/chef-software-hidden-api/) — The hidden API from Chef Software, for hidden.
 - [Chef Software Job Scheduler API](https://apis.io/apis/chef-software/chef-software-job-scheduler-api/) — The Job Scheduler API from Chef Software, for job scheduler.
+- [Chef Software Policies API](https://apis.io/apis/chef-software/chef-software-policies-api/) — A policy defines permissions for who may perform what action on which resources, based on the project. The 'who' is a user, a team, or a system. A policy…
+- [Chef Software Projects API](https://apis.io/apis/chef-software/chef-software-projects-api/) — Projects are used to group and permission Chef Automate resources as well as ingested data, specifically Compliance reports, Chef Infra Server events, and…
+- [Chef Software Reporting Service API](https://apis.io/apis/chef-software/chef-software-reportingservice-api/) — The ReportingService API from Chef Software, for reportingservice.
+- [Chef Software Retention API](https://apis.io/apis/chef-software/chef-software-retention-api/) — The Retention API from Chef Software, for retention.
+- [Chef Software Roles API](https://apis.io/apis/chef-software/chef-software-roles-api/) — A role encapsulates a list of actions. Chef Automate provides several default Chef-managed roles that cannot be altered but you may also define and use your…
+- [Chef Software Service Groups API](https://apis.io/apis/chef-software/chef-software-service-groups-api/) — The Service Groups API from Chef Software, for service groups.
 
 ### Published properties
 
@@ -143,10 +143,11 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Chef Software Agentic Access](https://apis.io/agentic-access/chef-software/chef-software-agentic-access/)
 
-#### JSON Schema (157)
+#### JSON Schema (190)
 
 The data models the API reads and writes.
 
+- [accountTokens](https://apis.io/schemas/chef-software/chef-software-account-tokens/)
 - [chef.automate.api.applications.GetServicesUsageCountResponse](https://apis.io/schemas/chef-software/chef-software-chef-automate-api-applications-get-services-usage-count-response/)
 - [chef.automate.api.applications.HealthCounts](https://apis.io/schemas/chef-software/chef-software-chef-automate-api-applications-health-counts/)
 - [chef.automate.api.applications.PeriodicJobConfig](https://apis.io/schemas/chef-software/chef-software-chef-automate-api-applications-periodic-job-config/)
@@ -171,8 +172,7 @@ The data models the API reads and writes.
 - [chef.automate.api.cfgmgmt.request.CreateRollout](https://apis.io/schemas/chef-software/chef-software-chef-automate-api-cfgmgmt-request-create-rollout/)
 - [chef.automate.api.cfgmgmt.response.NodeAttribute](https://apis.io/schemas/chef-software/chef-software-chef-automate-api-cfgmgmt-response-node-attribute/)
 - [NodeSegmentsWithRolloutProgress](https://apis.io/schemas/chef-software/chef-software-chef-automate-api-cfgmgmt-response-node-segments-with-rollout-progress/)
-- [chef.automate.api.cfgmgmt.response.NodesCounts](https://apis.io/schemas/chef-software/chef-software-chef-automate-api-cfgmgmt-response-nodes-counts/)
-- …and 132 more published on APIs.io
+- …and 165 more published on APIs.io
 
 #### JSON-LD (1)
 
